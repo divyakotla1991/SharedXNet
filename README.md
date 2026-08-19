@@ -222,7 +222,7 @@ SharedXNet/
 ## Installation
 
 ```text
-git clone <YOUR-GITHUB-REPOSITORY-URL>
+git clone https://github.com/divyakotla1991/SharedXNet
 cd SharedXNet
 python -m venv sharedxnet_env
 ```
