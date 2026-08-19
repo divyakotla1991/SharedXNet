@@ -611,8 +611,6 @@ Replace the placeholder bibliographic fields after publication.
 ```text
 @article{sharedxnet,
   title   = {SharedXNet: A Shared Representation Learning Framework for Simultaneous Disease Detection and Classification in Chest X-Rays},
-  author  = {Authors},
-  journal = {Journal},
   year    = {2026}
 }
 ```
