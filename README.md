@@ -1,4 +1,7 @@
-# SharedXNet
+[![DOI](https://zenodo.org/badge/1339081090.svg)](https://doi.org/10.5281/zenodo.22005992)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-SharedXNet-black?logo=github)](https://github.com/divyakotla1991/SharedXNet)
+
+
 
 ## Shared Representation Learning for Simultaneous Disease Detection and Classification in Chest X-Rays
 
